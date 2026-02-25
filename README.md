@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I’m Elroy, a 21-year-old guy on a journey of self-discovery through the exciting worlds of IT and engineering. Currently calling Singapore home, I am currently studying at SUTD CSD.
+I’m Elroy, a 23-year-old guy on a journey of self-discovery through the exciting worlds of IT and engineering. Currently calling Singapore home, I am currently studying at SUTD CSD.
 <!--
 **TanYuanXiangElroy/TanYuanXiangElroy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
